@@ -1,0 +1,8 @@
+# NAME: Jav
+# FORMAT: Reka 官方 rule-set YAML —— behavior: domain, format: yaml
+payload:
+  - '+.jdbstatic.com'
+  - '+.javdb.com'
+  - '+.yfsp.tv'
+  - '+.pipecdn.vip'
+  - '+.anybound.vip'

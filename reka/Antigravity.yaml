@@ -1,0 +1,10 @@
+# NAME: Antigravity
+# DESC: Google Antigravity IDE (com.google.antigravity) 分流规则
+# FORMAT: Reka 官方 rule-set YAML —— behavior: classical, format: yaml
+payload:
+  # antigravity.google / antigravity.google.com / antigravity-unleash.goog
+  - DOMAIN-KEYWORD,antigravity
+  # cloudcode-pa.googleapis.com / daily-cloudcode-pa.googleapis.com
+  - DOMAIN-KEYWORD,cloudcode-pa
+  # .goog 顶级域
+  - DOMAIN-SUFFIX,goog

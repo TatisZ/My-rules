@@ -1,0 +1,18 @@
+# NAME: Direct
+# DESC: 自定义直连域名（PT / 群晖 / 学术站点）
+# FORMAT: Reka 官方 rule-set YAML —— behavior: domain, format: yaml
+# NOTE: ubits.club 已移出本文件（上海移动直连优选 IP 的 443 端口抖动/超时），
+#       改为在 Reka 主配置文件中单独指定走代理。
+payload:
+  - '+.keepfrds.com'
+  - '+.chinastock.com.cn'
+  - '+.hhanclub.top'
+  - '+.pterclub.net'
+  - '+.myds.me'
+  - '+.account.synology.com'
+  - '+.ddns.synology.com'
+  - '+.checkport.synology.com'
+  - '+.checkipv6.synology.com'
+  - '+.checkip.synology.com'
+  - '+.ptchina.org'
+  - '+.20111020.xyz'
