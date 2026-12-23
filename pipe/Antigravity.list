@@ -1,0 +1,9 @@
+# NAME: Antigravity
+# FORMAT: Pipe rule-set (format=surge)
+
+# antigravity.google / antigravity.google.com / antigravity-unleash.goog
+DOMAIN-KEYWORD,antigravity
+# cloudcode-pa.googleapis.com / daily-cloudcode-pa.googleapis.com
+DOMAIN-KEYWORD,cloudcode-pa
+# .goog 顶级域
+DOMAIN-SUFFIX,goog
