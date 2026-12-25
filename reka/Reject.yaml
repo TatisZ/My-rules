@@ -1,0 +1,7 @@
+# NAME: Reject
+# DESC: 第三方统计与追踪脚本拦截
+# FORMAT: Reka 官方 rule-set YAML —— behavior: domain, format: yaml
+payload:
+  - '+.clarity.ms'
+  - '+.cnzz.com'
+  - '+.googletagmanager.com'

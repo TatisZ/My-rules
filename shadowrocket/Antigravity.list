@@ -7,3 +7,5 @@ DOMAIN-KEYWORD,antigravity
 DOMAIN-KEYWORD,cloudcode-pa
 # .goog 顶级域
 DOMAIN-SUFFIX,goog
+# OpenRouter 多模型 LLM API 平台
+DOMAIN-SUFFIX,openrouter.ai

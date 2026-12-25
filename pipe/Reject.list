@@ -1,0 +1,7 @@
+# NAME: Reject
+# DESC: 第三方统计与追踪脚本拦截
+# FORMAT: Pipe rule-set (format=surge)
+
+DOMAIN-SUFFIX,clarity.ms
+DOMAIN-SUFFIX,cnzz.com
+DOMAIN-SUFFIX,googletagmanager.com

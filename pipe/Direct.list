@@ -13,3 +13,17 @@ DOMAIN-SUFFIX,checkipv6.synology.com
 DOMAIN-SUFFIX,checkip.synology.com
 DOMAIN-SUFFIX,ptchina.org
 DOMAIN-SUFFIX,20111020.xyz
+DOMAIN,invite.linuxdo.org
+IP-CIDR,223.5.5.5/32,no-resolve
+IP-CIDR,223.6.6.6/32,no-resolve
+IP-CIDR,1.12.12.12/32,no-resolve
+IP-CIDR,120.53.53.53/32,no-resolve
+DOMAIN-SUFFIX,njlycc.com
+DOMAIN-SUFFIX,xunwn.com
+DOMAIN-SUFFIX,hnyongshun.cn
+DOMAIN-SUFFIX,namitiyu.com
+DOMAIN-SUFFIX,qiandongslim.com
+DOMAIN-SUFFIX,sportnanoapi.com
+DOMAIN-SUFFIX,chinajiushengjixie.com
+DOMAIN-SUFFIX,purpleglorycap.com
+DOMAIN-SUFFIX,imnono.net

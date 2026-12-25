@@ -1,8 +1,13 @@
 # NAME: Jav
+# DESC: 影视 / 成人 / 爱壹帆 / UBits PT / kzb001 主站等代理域名
 # FORMAT: Reka 官方 rule-set YAML —— behavior: domain, format: yaml
 payload:
   - '+.jdbstatic.com'
   - '+.javdb.com'
   - '+.yfsp.tv'
+  - '+.kubb.tv'
   - '+.pipecdn.vip'
   - '+.anybound.vip'
+  - '+.ubits.club'
+  - '+.kzb001.net'
+  - '+.drleao.cn'
