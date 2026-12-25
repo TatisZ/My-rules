@@ -1,0 +1,15 @@
+# NAME: Direct
+# FORMAT: Shadowrocket rule-set (.list)
+
+DOMAIN-SUFFIX,keepfrds.com
+DOMAIN-SUFFIX,chinastock.com.cn
+DOMAIN-SUFFIX,hhanclub.top
+DOMAIN-SUFFIX,pterclub.net
+DOMAIN-SUFFIX,myds.me
+DOMAIN-SUFFIX,account.synology.com
+DOMAIN-SUFFIX,ddns.synology.com
+DOMAIN-SUFFIX,checkport.synology.com
+DOMAIN-SUFFIX,checkipv6.synology.com
+DOMAIN-SUFFIX,checkip.synology.com
+DOMAIN-SUFFIX,ptchina.org
+DOMAIN-SUFFIX,20111020.xyz
