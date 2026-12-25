@@ -1,8 +1,19 @@
 # NAME: Direct
-# DESC: 自定义直连规则（PT / 群晖 / 社区 / 公共 DoH DNS / kzb001 直播国内 CDN）
+# DESC: 自定义直连规则（局域网 LAN / PT / 群晖 / 社区 / 公共 DoH DNS / kzb001 直播国内 CDN）
 # FORMAT: Reka 官方 rule-set YAML —— behavior: classical, format: yaml
 # NOTE: ubits.club 已移至 Jav.yaml（上海移动直连优选 IP 的 443 端口抖动/超时，走代理）。
+#       IP-CIDR / IP-CIDR6 行保留 no-resolve，避免域名请求被强制解析。
 payload:
+  # --- 局域网 / 本机回环（原 LAN.yaml）---
+  - DOMAIN-KEYWORD,localhost
+  - DOMAIN-SUFFIX,local
+  - 'IP-CIDR6,fe80::/10,no-resolve'
+  - IP-CIDR,224.0.0.0/4,no-resolve
+  - IP-CIDR,100.64.0.0/10,no-resolve
+  - IP-CIDR,127.0.0.0/8,no-resolve
+  - IP-CIDR,172.16.0.0/12,no-resolve
+  - IP-CIDR,10.0.0.0/8,no-resolve
+  - IP-CIDR,192.168.0.0/16,no-resolve
   # --- PT / 群晖 / 常用直连站点 ---
   - DOMAIN-SUFFIX,keepfrds.com
   - DOMAIN-SUFFIX,chinastock.com.cn

@@ -1,6 +1,16 @@
 # NAME: Direct
+# DESC: 自定义直连规则（局域网 LAN / PT / 群晖 / 社区 / 公共 DoH DNS / kzb001 直播国内 CDN）
 # FORMAT: Shadowrocket rule-set (.list)
 
+DOMAIN-KEYWORD,localhost
+DOMAIN-SUFFIX,local
+IP-CIDR6,fe80::/10,no-resolve
+IP-CIDR,224.0.0.0/4,no-resolve
+IP-CIDR,100.64.0.0/10,no-resolve
+IP-CIDR,127.0.0.0/8,no-resolve
+IP-CIDR,172.16.0.0/12,no-resolve
+IP-CIDR,10.0.0.0/8,no-resolve
+IP-CIDR,192.168.0.0/16,no-resolve
 DOMAIN-SUFFIX,keepfrds.com
 DOMAIN-SUFFIX,chinastock.com.cn
 DOMAIN-SUFFIX,hhanclub.top
