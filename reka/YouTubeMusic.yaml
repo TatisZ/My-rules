@@ -1,0 +1,12 @@
+# NAME: YouTubeMusic
+# AUTHOR: blackmatrix7
+# REPO: https://github.com/blackmatrix7/ios_rule_script
+# UPDATED: 2025-06-06 09:15:10
+# DESC: YouTube Music 分流规则（来源：blackmatrix7/ios_rule_script QuantumultX/YouTubeMusic）
+# FORMAT: Reka 官方 rule-set YAML —— behavior: classical, format: yaml
+payload:
+  - DOMAIN,music.youtube.com
+  - USER-AGENT,*YouTubeMusic*
+  - USER-AGENT,*com.google.ios.youtubemusic*
+  - USER-AGENT,YouTubeMusic*
+  - USER-AGENT,com.google.ios.youtubemusic*
