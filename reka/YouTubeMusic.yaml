@@ -1,11 +1,23 @@
 # NAME: YouTubeMusic
-# AUTHOR: blackmatrix7
+# AUTHOR: blackmatrix7 / TatisZ
 # REPO: https://github.com/blackmatrix7/ios_rule_script
-# UPDATED: 2025-06-06 09:15:10
-# DESC: YouTube Music 分流规则（来源：blackmatrix7/ios_rule_script QuantumultX/YouTubeMusic）
+# UPDATED: 2026-12-30
+# DESC: YouTube Music 分流规则（网页端 + iOS App，补齐播放流与校验域名以避免跨区/跨 IP 分流失败）
+# NOTE: googlevideo.com / youtubei.googleapis.com / jnn-pa.googleapis.com / ytimg.com 等与 YouTube 共用
 # FORMAT: Reka 官方 rule-set YAML —— behavior: classical, format: yaml
 payload:
+  # YouTube Music 主站与网页播放器
   - DOMAIN,music.youtube.com
+  # 音视频流 CDN（网页端播放必需；与普通 YouTube 共用）
+  - DOMAIN-SUFFIX,googlevideo.com
+  # InnerTube API / 播放校验 (BotGuard PO Token)
+  - DOMAIN,youtubei.googleapis.com
+  - DOMAIN,jnn-pa.googleapis.com
+  # 封面与头像资源
+  - DOMAIN,yt3.googleusercontent.com
+  - DOMAIN,yt3.ggpht.com
+  - DOMAIN-SUFFIX,ytimg.com
+  # iOS App UA（仅在开启对应域名 MITM 时生效）
   - USER-AGENT,*YouTubeMusic*
   - USER-AGENT,*com.google.ios.youtubemusic*
   - USER-AGENT,YouTubeMusic*
