@@ -4,13 +4,14 @@
 # UPDATED: 2027-01-01
 # DESC: 自定义直连规则（PT / 群晖 / 社区 / 公共 DoH DNS / kzb001 直播国内 CDN）
 # FORMAT: Reka 官方 rule-set YAML —— behavior: classical, format: yaml
-# NOTE: 已移除与 Reka 内置 GEOIP,LAN 重复的 7 条内网 CIDR 段；localhost 已收紧为 DOMAIN-SUFFIX。
-#       ubits.club 位于 Jav.yaml（上海移动直连优选 IP 的 443 端口抖动/超时，走代理）。
+# NOTE: 已移除与 Reka 内置 GEOIP,LAN 重复的 6 条内网 CIDR 段；保留 100.64.0.0/10（CGNAT/Tailscale，实测未被 GEOIP,LAN 覆盖）。
+#       localhost 已收紧为 DOMAIN-SUFFIX；ubits.club 位于 Jav.yaml（上海移动直连优选 IP 的 443 端口抖动/超时，走代理）。
 #       IP-CIDR 行保留 no-resolve，避免域名请求被强制解析。
 payload:
-  # --- 本机域名 ---
+  # --- 本机域名 / CGNAT（Tailscale） ---
   - DOMAIN-SUFFIX,localhost
   - DOMAIN-SUFFIX,local
+  - IP-CIDR,100.64.0.0/10,no-resolve
   # --- PT / 群晖 / 常用直连站点 ---
   - DOMAIN-SUFFIX,keepfrds.com
   - DOMAIN-SUFFIX,chinastock.com.cn
