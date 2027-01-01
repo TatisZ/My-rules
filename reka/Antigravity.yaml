@@ -1,12 +1,23 @@
 # NAME: Antigravity
-# DESC: Google Antigravity IDE (com.google.antigravity) 与 OpenRouter 分流规则
+# AUTHOR: TatisZ
+# REPO: https://github.com/TatisZ/My-rules
+# UPDATED: 2027-01-01
+# DESC: Google Antigravity IDE / CLI (language_server) 与 OpenRouter 精准分流规则（走 US 分组）
 # FORMAT: Reka 官方 rule-set YAML —— behavior: classical, format: yaml
+# NOTE: 已移除过宽的 DOMAIN-SUFFIX,goog；补充实测遗漏的 aicode / jetski-webchannel 与官方 businessaicode 端点。
+#       通用 Google 域名（accounts/oauth2/play/www/fonts/gstatic）不纳入，避免影响其他 Google 服务分流。
 payload:
-  # antigravity.google / antigravity.google.com / antigravity-unleash.goog
+  # antigravity.google / antigravity.google.com / antigravity-unleash.goog / antigravity.googleapis.com / auto-updater
   - DOMAIN-KEYWORD,antigravity
   # cloudcode-pa.googleapis.com / daily-cloudcode-pa.googleapis.com
   - DOMAIN-KEYWORD,cloudcode-pa
-  # .goog 顶级域
-  - DOMAIN-SUFFIX,goog
+  # Antigravity language_server 实测后端 API
+  - DOMAIN,aicode.googleapis.com
+  - DOMAIN,jetski-webchannel.googleapis.com
+  # Google Antigravity 官方企业编排端点
+  - DOMAIN,businessaicode.googleapis.com
+  - DOMAIN,businessaicode.us.rep.googleapis.com
+  - DOMAIN,businessaicode.eu.rep.googleapis.com
+  - DOMAIN,businessaicode.mtls.googleapis.com
   # OpenRouter 多模型 LLM API 平台
   - DOMAIN-SUFFIX,openrouter.ai

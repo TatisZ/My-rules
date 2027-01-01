@@ -1,7 +1,10 @@
 # NAME: Reject
-# DESC: 第三方统计与追踪脚本拦截
-# FORMAT: Reka 官方 rule-set YAML —— behavior: domain, format: yaml
+# AUTHOR: TatisZ
+# REPO: https://github.com/TatisZ/My-rules
+# UPDATED: 2027-01-01
+# DESC: kzb001 第三方统计与追踪脚本拦截
+# FORMAT: Reka 官方 rule-set YAML —— behavior: classical, format: yaml
 payload:
-  - '+.clarity.ms'
-  - '+.cnzz.com'
-  - '+.googletagmanager.com'
+  - DOMAIN-SUFFIX,clarity.ms
+  - DOMAIN-SUFFIX,cnzz.com
+  - DOMAIN-SUFFIX,googletagmanager.com
